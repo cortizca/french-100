@@ -1,0 +1,35 @@
+name: Weekly quiz from my mistakes
+
+on:
+  schedule:
+    - cron: "17 12 * * 1" # Mondays 12:17 UTC = 7:17 Toronto (EST), 8:17 in summer (EDT)
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  issues: write
+
+jobs:
+  quiz:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Build quiz
+        id: quiz
+        run: |
+          set +e
+          python scripts/weekly_quiz.py > quiz.md
+          echo "code=$?" >> "$GITHUB_OUTPUT"
+
+      - name: Open issue
+        if: steps.quiz.outputs.code == '0'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh label create quiz --color 5319e7 --force
+          gh issue create --title "🧩 Quiz de la semaine — $(date +%Y-%m-%d)" --body-file quiz.md --label quiz

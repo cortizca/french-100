@@ -1,0 +1,886 @@
+{
+ "units": [
+  {
+   "unit": 1,
+   "focus": "Présent + verbes pronominaux"
+  },
+  {
+   "unit": 2,
+   "focus": "Passé composé vs imparfait"
+  },
+  {
+   "unit": 3,
+   "focus": "Accord du participe passé"
+  },
+  {
+   "unit": 4,
+   "focus": "Futur simple & futur proche"
+  },
+  {
+   "unit": 5,
+   "focus": "Pronoms COD / COI"
+  },
+  {
+   "unit": 6,
+   "focus": "Pronoms y et en"
+  },
+  {
+   "unit": 7,
+   "focus": "Articles, partitifs, quantités"
+  },
+  {
+   "unit": 8,
+   "focus": "Prépositions"
+  },
+  {
+   "unit": 9,
+   "focus": "Comparatif & superlatif"
+  },
+  {
+   "unit": 10,
+   "focus": "Pronoms relatifs qui, que, où, dont"
+  },
+  {
+   "unit": 11,
+   "focus": "Conditionnel présent"
+  },
+  {
+   "unit": 12,
+   "focus": "Hypothèses avec si"
+  },
+  {
+   "unit": 13,
+   "focus": "Plus-que-parfait"
+  },
+  {
+   "unit": 14,
+   "focus": "Subjonctif : nécessité, volonté"
+  },
+  {
+   "unit": 15,
+   "focus": "Subjonctif vs indicatif : émotion, doute"
+  },
+  {
+   "unit": 16,
+   "focus": "Cause & conséquence"
+  },
+  {
+   "unit": 17,
+   "focus": "Opposition & concession"
+  },
+  {
+   "unit": 18,
+   "focus": "Discours rapporté"
+  },
+  {
+   "unit": 19,
+   "focus": "Voix passive & lequel / auquel / duquel"
+  },
+  {
+   "unit": 20,
+   "focus": "Gérondif & infinitif passé"
+  }
+ ],
+ "days": [
+  {
+   "day": 1,
+   "unit": 1,
+   "focus": "Présent + verbes pronominaux",
+   "prompt": "Décris ta routine du matin un jour de semaine, du réveil jusqu'à ton arrivée au travail.",
+   "starter": "Je me réveille vers…",
+   "review_day": false
+  },
+  {
+   "day": 2,
+   "unit": 1,
+   "focus": "Présent + verbes pronominaux",
+   "prompt": "Décris une journée typique au travail : tes tâches, tes réunions, tes outils.",
+   "starter": "D'habitude, je commence par…",
+   "review_day": false
+  },
+  {
+   "day": 3,
+   "unit": 1,
+   "focus": "Présent + verbes pronominaux",
+   "prompt": "Présente ton quartier à quelqu'un qui va y emménager.",
+   "starter": "Dans mon quartier, on trouve…",
+   "review_day": false
+  },
+  {
+   "day": 4,
+   "unit": 1,
+   "focus": "Présent + verbes pronominaux",
+   "prompt": "Décris ton week-end idéal, heure par heure.",
+   "starter": "Le samedi, je me lève…",
+   "review_day": false
+  },
+  {
+   "day": 5,
+   "unit": 1,
+   "focus": "Présent + verbes pronominaux",
+   "prompt": "RÉVISION : réécris de mémoire les phrases corrigées de la semaine, puis 3 nouvelles phrases avec se lever, s'habiller, se dépêcher.",
+   "starter": null,
+   "review_day": true
+  },
+  {
+   "day": 6,
+   "unit": 2,
+   "focus": "Passé composé vs imparfait",
+   "prompt": "Raconte ton premier jour dans ton emploi actuel.",
+   "starter": "Quand je suis arrivée, il y avait…",
+   "review_day": false
+  },
+  {
+   "day": 7,
+   "unit": 2,
+   "focus": "Passé composé vs imparfait",
+   "prompt": "Raconte un souvenir d'enfance.",
+   "starter": "Quand j'étais petite, …",
+   "review_day": false
+  },
+  {
+   "day": 8,
+   "unit": 2,
+   "focus": "Passé composé vs imparfait",
+   "prompt": "Raconte un défi physique que tu as relevé.",
+   "starter": "Il faisait… quand j'ai commencé à…",
+   "review_day": false
+  },
+  {
+   "day": 9,
+   "unit": 2,
+   "focus": "Passé composé vs imparfait",
+   "prompt": "Raconte une journée où tout a mal tourné.",
+   "starter": "Ce matin-là, il pleuvait et…",
+   "review_day": false
+  },
+  {
+   "day": 10,
+   "unit": 2,
+   "focus": "Passé composé vs imparfait",
+   "prompt": "RÉVISION : réécris tes erreurs corrigées, puis raconte en 3 phrases ce que tu faisais quand tu as reçu une bonne nouvelle.",
+   "starter": null,
+   "review_day": true
+  },
+  {
+   "day": 11,
+   "unit": 3,
+   "focus": "Accord du participe passé",
+   "prompt": "Qu'est-ce que tu as fait hier soir ? Utilise au moins 3 verbes avec être (aller, rentrer, sortir…).",
+   "starter": "Hier soir, je suis rentrée…",
+   "review_day": false
+  },
+  {
+   "day": 12,
+   "unit": 3,
+   "focus": "Accord du participe passé",
+   "prompt": "Raconte ta journée d'hier avec des verbes pronominaux au passé.",
+   "starter": "Je me suis levée à…",
+   "review_day": false
+  },
+  {
+   "day": 13,
+   "unit": 3,
+   "focus": "Accord du participe passé",
+   "prompt": "Parle d'une série ou d'un livre récent (COD placé avant le verbe).",
+   "starter": "La série que j'ai regardée…",
+   "review_day": false
+  },
+  {
+   "day": 14,
+   "unit": 3,
+   "focus": "Accord du participe passé",
+   "prompt": "Raconte un voyage fait avec des amies ou ta famille.",
+   "starter": "Nous sommes parties…",
+   "review_day": false
+  },
+  {
+   "day": 15,
+   "unit": 3,
+   "focus": "Accord du participe passé",
+   "prompt": "RÉVISION : réécris tes erreurs corrigées, puis 3 phrases avec « les … que j'ai … » (accord avec le COD).",
+   "starter": null,
+   "review_day": true
+  },
+  {
+   "day": 16,
+   "unit": 4,
+   "focus": "Futur simple & futur proche",
+   "prompt": "Décris tes projets pour les vacances des fêtes.",
+   "starter": "Pendant les fêtes, je vais…",
+   "review_day": false
+  },
+  {
+   "day": 17,
+   "unit": 4,
+   "focus": "Futur simple & futur proche",
+   "prompt": "Imagine ta vie dans cinq ans.",
+   "starter": "Dans cinq ans, je serai…",
+   "review_day": false
+  },
+  {
+   "day": 18,
+   "unit": 4,
+   "focus": "Futur simple & futur proche",
+   "prompt": "Écris tes objectifs pour ces 100 jours de français.",
+   "starter": "À la fin du défi, je pourrai…",
+   "review_day": false
+  },
+  {
+   "day": 19,
+   "unit": 4,
+   "focus": "Futur simple & futur proche",
+   "prompt": "Prédis comment le travail des analystes de données changera avec l'IA.",
+   "starter": "Dans dix ans, les analystes ne feront plus…",
+   "review_day": false
+  },
+  {
+   "day": 20,
+   "unit": 4,
+   "focus": "Futur simple & futur proche",
+   "prompt": "RÉVISION : réécris tes erreurs corrigées, puis 3 phrases avec quand + futur (« Quand j'aurai le temps, je… »).",
+   "starter": null,
+   "review_day": true
+  },
+  {
+   "day": 21,
+   "unit": 5,
+   "focus": "Pronoms COD / COI",
+   "prompt": "Quels cadeaux offres-tu cette année, et à qui ?",
+   "starter": "À ma sœur, je lui offre…",
+   "review_day": false
+  },
+  {
+   "day": 22,
+   "unit": 5,
+   "focus": "Pronoms COD / COI",
+   "prompt": "Décris comment tu gères tes courriels au travail.",
+   "starter": "Je les lis le matin et je leur réponds…",
+   "review_day": false
+  },
+  {
+   "day": 23,
+   "unit": 5,
+   "focus": "Pronoms COD / COI",
+   "prompt": "Donne des conseils à un nouveau collègue (impératif + pronoms).",
+   "starter": "Les rapports ? Vérifie-les avant de…",
+   "review_day": false
+  },
+  {
+   "day": 24,
+   "unit": 5,
+   "focus": "Pronoms COD / COI",
+   "prompt": "Parle d'une personne que tu admires.",
+   "starter": "Je l'admire parce que…",
+   "review_day": false
+  },
+  {
+   "day": 25,
+   "unit": 5,
+   "focus": "Pronoms COD / COI",
+   "prompt": "RÉVISION : réécris tes erreurs corrigées, puis 3 phrases au passé composé avec un pronom (« je l'ai vue », « je leur ai écrit »).",
+   "starter": null,
+   "review_day": true
+  },
+  {
+   "day": 26,
+   "unit": 6,
+   "focus": "Pronoms y et en",
+   "prompt": "Parle de tes habitudes au supermarché.",
+   "starter": "Du café ? J'en achète…",
+   "review_day": false
+  },
+  {
+   "day": 27,
+   "unit": 6,
+   "focus": "Pronoms y et en",
+   "prompt": "Parle d'un endroit où tu vas souvent.",
+   "starter": "Le parc ? J'y vais…",
+   "review_day": false
+  },
+  {
+   "day": 28,
+   "unit": 6,
+   "focus": "Pronoms y et en",
+   "prompt": "Parle de tes applis et outils préférés : combien en as-tu, lesquels utilises-tu ?",
+   "starter": "Des applis de langue, j'en ai…",
+   "review_day": false
+  },
+  {
+   "day": 29,
+   "unit": 6,
+   "focus": "Pronoms y et en",
+   "prompt": "Réponds : Tu habites à Toronto depuis quand ? Tu en es contente ? Tu penses à déménager ?",
+   "starter": "J'y habite depuis…",
+   "review_day": false
+  },
+  {
+   "day": 30,
+   "unit": 6,
+   "focus": "Pronoms y et en",
+   "prompt": "RÉVISION : réécris tes erreurs corrigées, puis 3 phrases avec y ou en à la forme négative (« je n'y vais plus »).",
+   "starter": null,
+   "review_day": true
+  },
+  {
+   "day": 31,
+   "unit": 7,
+   "focus": "Articles, partitifs, quantités",
+   "prompt": "Décris ce que tu manges dans une journée typique.",
+   "starter": "Le matin, je prends du…",
+   "review_day": false
+  },
+  {
+   "day": 32,
+   "unit": 7,
+   "focus": "Articles, partitifs, quantités",
+   "prompt": "Écris ta liste d'épicerie pour un repas de fête, avec des quantités.",
+   "starter": "Il me faut un kilo de…, deux boîtes de…",
+   "review_day": false
+  },
+  {
+   "day": 33,
+   "unit": 7,
+   "focus": "Articles, partitifs, quantités",
+   "prompt": "Explique une recette de ton pays.",
+   "starter": "Pour faire ce plat, il faut de la…",
+   "review_day": false
+  },
+  {
+   "day": 34,
+   "unit": 7,
+   "focus": "Articles, partitifs, quantités",
+   "prompt": "Ce que tu ne manges pas ou ne bois pas (négation + de).",
+   "starter": "Je ne bois pas de…",
+   "review_day": false
+  },
+  {
+   "day": 35,
+   "unit": 7,
+   "focus": "Articles, partitifs, quantités",
+   "prompt": "RÉVISION : réécris tes erreurs corrigées, puis 3 phrases qui opposent le / du / de (« J'aime le thé, je bois du thé, je ne bois pas de café »).",
+   "starter": null,
+   "review_day": true
+  },
+  {
+   "day": 36,
+   "unit": 8,
+   "focus": "Prépositions",
+   "prompt": "Parle des pays et des villes que tu as visités ou veux visiter.",
+   "starter": "Je suis allée au…, en…, à…",
+   "review_day": false
+  },
+  {
+   "day": 37,
+   "unit": 8,
+   "focus": "Prépositions",
+   "prompt": "Décris ton trajet pour aller au travail.",
+   "starter": "Je pars de chez moi à…",
+   "review_day": false
+  },
+  {
+   "day": 38,
+   "unit": 8,
+   "focus": "Prépositions",
+   "prompt": "Ce que tu as commencé à faire ou arrêté de faire cette année.",
+   "starter": "J'ai commencé à…, j'ai décidé de…",
+   "review_day": false
+  },
+  {
+   "day": 39,
+   "unit": 8,
+   "focus": "Prépositions",
+   "prompt": "Décris ton coin de travail (sur, sous, à côté de, en face de).",
+   "starter": "À gauche de mon écran, il y a…",
+   "review_day": false
+  },
+  {
+   "day": 40,
+   "unit": 8,
+   "focus": "Prépositions",
+   "prompt": "RÉVISION : réécris tes erreurs corrigées, puis 3 phrases avec essayer de / réussir à / s'habituer à.",
+   "starter": null,
+   "review_day": true
+  },
+  {
+   "day": 41,
+   "unit": 9,
+   "focus": "Comparatif & superlatif",
+   "prompt": "Compare Toronto et ta ville natale.",
+   "starter": "Toronto est plus… que…",
+   "review_day": false
+  },
+  {
+   "day": 42,
+   "unit": 9,
+   "focus": "Comparatif & superlatif",
+   "prompt": "Compare deux outils que tu utilises (ex. Excel et Databricks).",
+   "starter": "Databricks est meilleur pour…",
+   "review_day": false
+  },
+  {
+   "day": 43,
+   "unit": 9,
+   "focus": "Comparatif & superlatif",
+   "prompt": "Compare l'hiver canadien et le climat de ton enfance.",
+   "starter": "L'hiver ici est beaucoup plus…",
+   "review_day": false
+  },
+  {
+   "day": 44,
+   "unit": 9,
+   "focus": "Comparatif & superlatif",
+   "prompt": "Décris le meilleur et le pire repas de ta vie.",
+   "starter": "Le meilleur repas de ma vie, c'était…",
+   "review_day": false
+  },
+  {
+   "day": 45,
+   "unit": 9,
+   "focus": "Comparatif & superlatif",
+   "prompt": "RÉVISION : réécris tes erreurs corrigées, puis 3 phrases avec meilleur / mieux / pire.",
+   "starter": null,
+   "review_day": true
+  },
+  {
+   "day": 46,
+   "unit": 10,
+   "focus": "Pronoms relatifs qui, que, où, dont",
+   "prompt": "Décris l'appartement de tes rêves.",
+   "starter": "Je voudrais un appartement qui… et que…",
+   "review_day": false
+  },
+  {
+   "day": 47,
+   "unit": 10,
+   "focus": "Pronoms relatifs qui, que, où, dont",
+   "prompt": "Présente un collègue sans dire son nom.",
+   "starter": "C'est une personne dont…",
+   "review_day": false
+  },
+  {
+   "day": 48,
+   "unit": 10,
+   "focus": "Pronoms relatifs qui, que, où, dont",
+   "prompt": "Parle d'une ville où tu aimerais vivre.",
+   "starter": "C'est une ville où…",
+   "review_day": false
+  },
+  {
+   "day": 49,
+   "unit": 10,
+   "focus": "Pronoms relatifs qui, que, où, dont",
+   "prompt": "Décris un objet dont tu ne pourrais pas te passer.",
+   "starter": "C'est l'objet dont…",
+   "review_day": false
+  },
+  {
+   "day": 50,
+   "unit": 10,
+   "focus": "Pronoms relatifs qui, que, où, dont",
+   "prompt": "MI-PARCOURS : relis ton texte du jour 1 et réécris-le avec ce que tu as appris (ajoute au moins 2 pronoms relatifs).",
+   "starter": null,
+   "review_day": true
+  },
+  {
+   "day": 51,
+   "unit": 11,
+   "focus": "Conditionnel présent",
+   "prompt": "Écris un courriel poli à ton propriétaire pour demander une réparation.",
+   "starter": "Pourriez-vous…",
+   "review_day": false
+  },
+  {
+   "day": 52,
+   "unit": 11,
+   "focus": "Conditionnel présent",
+   "prompt": "Donne des conseils à quelqu'un qui commence le français.",
+   "starter": "À ta place, je lirais…",
+   "review_day": false
+  },
+  {
+   "day": 53,
+   "unit": 11,
+   "focus": "Conditionnel présent",
+   "prompt": "Décris ta journée de rêve.",
+   "starter": "Je me lèverais tard, je…",
+   "review_day": false
+  },
+  {
+   "day": 54,
+   "unit": 11,
+   "focus": "Conditionnel présent",
+   "prompt": "Ce que tu changerais à ton travail.",
+   "starter": "Ce serait bien de… / Il faudrait…",
+   "review_day": false
+  },
+  {
+   "day": 55,
+   "unit": 11,
+   "focus": "Conditionnel présent",
+   "prompt": "RÉVISION : réécris tes erreurs corrigées, puis 3 phrases de politesse (vouloir, pouvoir, aimer au conditionnel).",
+   "starter": null,
+   "review_day": true
+  },
+  {
+   "day": 56,
+   "unit": 12,
+   "focus": "Hypothèses avec si",
+   "prompt": "Si tu gagnais à la loterie, que ferais-tu ?",
+   "starter": "Si je gagnais…",
+   "review_day": false
+  },
+  {
+   "day": 57,
+   "unit": 12,
+   "focus": "Hypothèses avec si",
+   "prompt": "Si tu pouvais parler une autre langue parfaitement, laquelle choisirais-tu et pourquoi ?",
+   "starter": "Si je pouvais…",
+   "review_day": false
+  },
+  {
+   "day": 58,
+   "unit": 12,
+   "focus": "Hypothèses avec si",
+   "prompt": "Si tu n'étais pas analyste de données, quel métier ferais-tu ?",
+   "starter": "Si je n'étais pas…",
+   "review_day": false
+  },
+  {
+   "day": 59,
+   "unit": 12,
+   "focus": "Hypothèses avec si",
+   "prompt": "Un regret ou une chance : si tu avais su… (si + plus-que-parfait, conditionnel passé).",
+   "starter": "Si j'avais su…, j'aurais…",
+   "review_day": false
+  },
+  {
+   "day": 60,
+   "unit": 12,
+   "focus": "Hypothèses avec si",
+   "prompt": "RÉVISION : réécris tes erreurs corrigées, puis 3 phrases : si + présent, si + imparfait, si + plus-que-parfait.",
+   "starter": null,
+   "review_day": true
+  },
+  {
+   "day": 61,
+   "unit": 13,
+   "focus": "Plus-que-parfait",
+   "prompt": "Raconte une fois où tu es arrivée en retard : que s'était-il passé avant ?",
+   "starter": "Quand je suis arrivée, la réunion avait déjà…",
+   "review_day": false
+  },
+  {
+   "day": 62,
+   "unit": 13,
+   "focus": "Plus-que-parfait",
+   "prompt": "Raconte un grand déménagement : qu'avais-tu préparé avant ?",
+   "starter": "Avant de partir, j'avais…",
+   "review_day": false
+  },
+  {
+   "day": 63,
+   "unit": 13,
+   "focus": "Plus-que-parfait",
+   "prompt": "Raconte une surprise : ce que tu ne savais pas.",
+   "starter": "Je ne savais pas qu'elle avait…",
+   "review_day": false
+  },
+  {
+   "day": 64,
+   "unit": 13,
+   "focus": "Plus-que-parfait",
+   "prompt": "Raconte une erreur au travail et ce qui l'avait causée.",
+   "starter": "Le rapport était faux parce que j'avais…",
+   "review_day": false
+  },
+  {
+   "day": 65,
+   "unit": 13,
+   "focus": "Plus-que-parfait",
+   "prompt": "RÉVISION : réécris tes erreurs corrigées, puis 3 phrases avec déjà / pas encore + plus-que-parfait.",
+   "starter": null,
+   "review_day": true
+  },
+  {
+   "day": 66,
+   "unit": 14,
+   "focus": "Subjonctif : nécessité, volonté",
+   "prompt": "Ce que tu dois faire cette semaine.",
+   "starter": "Cette semaine, il faut que je…",
+   "review_day": false
+  },
+  {
+   "day": 67,
+   "unit": 14,
+   "focus": "Subjonctif : nécessité, volonté",
+   "prompt": "Ce que ton gestionnaire veut que tu fasses.",
+   "starter": "Mon gestionnaire veut que je…",
+   "review_day": false
+  },
+  {
+   "day": 68,
+   "unit": 14,
+   "focus": "Subjonctif : nécessité, volonté",
+   "prompt": "Conseils pour réussir une certification.",
+   "starter": "Pour réussir, il est essentiel que tu…",
+   "review_day": false
+  },
+  {
+   "day": 69,
+   "unit": 14,
+   "focus": "Subjonctif : nécessité, volonté",
+   "prompt": "Les règles de ta maison idéale.",
+   "starter": "Je voudrais que chacun…",
+   "review_day": false
+  },
+  {
+   "day": 70,
+   "unit": 14,
+   "focus": "Subjonctif : nécessité, volonté",
+   "prompt": "RÉVISION : réécris tes erreurs corrigées, puis 3 phrases avec les irréguliers être, avoir, faire, aller au subjonctif.",
+   "starter": null,
+   "review_day": true
+  },
+  {
+   "day": 71,
+   "unit": 15,
+   "focus": "Subjonctif vs indicatif : émotion, doute",
+   "prompt": "Réagis à une nouvelle du jour (Radio-Canada).",
+   "starter": "Je suis surprise que… / Je pense que…",
+   "review_day": false
+  },
+  {
+   "day": 72,
+   "unit": 15,
+   "focus": "Subjonctif vs indicatif : émotion, doute",
+   "prompt": "Tes doutes sur une technologie.",
+   "starter": "Je doute que l'IA puisse… mais je crois que…",
+   "review_day": false
+  },
+  {
+   "day": 73,
+   "unit": 15,
+   "focus": "Subjonctif vs indicatif : émotion, doute",
+   "prompt": "Ce qui te rend heureuse ou t'agace.",
+   "starter": "Je suis contente que… / Ça m'agace que…",
+   "review_day": false
+  },
+  {
+   "day": 74,
+   "unit": 15,
+   "focus": "Subjonctif vs indicatif : émotion, doute",
+   "prompt": "Décris une habitude avec pour que, avant que, à moins que.",
+   "starter": "Je pars tôt pour que…",
+   "review_day": false
+  },
+  {
+   "day": 75,
+   "unit": 15,
+   "focus": "Subjonctif vs indicatif : émotion, doute",
+   "prompt": "RÉVISION : réécris tes erreurs corrigées, puis 3 paires de phrases : je pense que (indicatif) / je ne pense pas que (subjonctif).",
+   "starter": null,
+   "review_day": true
+  },
+  {
+   "day": 76,
+   "unit": 16,
+   "focus": "Cause & conséquence",
+   "prompt": "Pourquoi apprends-tu le français ?",
+   "starter": "J'apprends le français parce que… / puisque…",
+   "review_day": false
+  },
+  {
+   "day": 77,
+   "unit": 16,
+   "focus": "Cause & conséquence",
+   "prompt": "Explique un problème de données et ses conséquences.",
+   "starter": "À cause de…, donc…",
+   "review_day": false
+  },
+  {
+   "day": 78,
+   "unit": 16,
+   "focus": "Cause & conséquence",
+   "prompt": "Explique un achat important et pourquoi tu l'as fait.",
+   "starter": "Grâce à…, c'est pourquoi…",
+   "review_day": false
+  },
+  {
+   "day": 79,
+   "unit": 16,
+   "focus": "Cause & conséquence",
+   "prompt": "Explique les causes de la circulation à Toronto.",
+   "starter": "Comme…, il en résulte que…",
+   "review_day": false
+  },
+  {
+   "day": 80,
+   "unit": 16,
+   "focus": "Cause & conséquence",
+   "prompt": "RÉVISION : réécris tes erreurs corrigées, puis 3 phrases : grâce à vs à cause de, et si bien que.",
+   "starter": null,
+   "review_day": true
+  },
+  {
+   "day": 81,
+   "unit": 17,
+   "focus": "Opposition & concession",
+   "prompt": "Avantages et inconvénients de vivre à Toronto.",
+   "starter": "Bien que Toronto soit chère, …",
+   "review_day": false
+  },
+  {
+   "day": 82,
+   "unit": 17,
+   "focus": "Opposition & concession",
+   "prompt": "Télétravail ou bureau ?",
+   "starter": "Alors que le télétravail…, le bureau…",
+   "review_day": false
+  },
+  {
+   "day": 83,
+   "unit": 17,
+   "focus": "Opposition & concession",
+   "prompt": "Raconte une décision difficile.",
+   "starter": "Malgré…, j'ai quand même…",
+   "review_day": false
+  },
+  {
+   "day": 84,
+   "unit": 17,
+   "focus": "Opposition & concession",
+   "prompt": "Les réseaux sociaux : pour et contre.",
+   "starter": "D'un côté…, de l'autre… pourtant…",
+   "review_day": false
+  },
+  {
+   "day": 85,
+   "unit": 17,
+   "focus": "Opposition & concession",
+   "prompt": "RÉVISION : réécris tes erreurs corrigées, puis 3 phrases : bien que + subjonctif, malgré + nom, même si + indicatif.",
+   "starter": null,
+   "review_day": true
+  },
+  {
+   "day": 86,
+   "unit": 18,
+   "focus": "Discours rapporté",
+   "prompt": "Rapporte une conversation récente avec un collègue.",
+   "starter": "Il m'a dit que…",
+   "review_day": false
+  },
+  {
+   "day": 87,
+   "unit": 18,
+   "focus": "Discours rapporté",
+   "prompt": "Rapporte ce que ton tuteur t'a dit au dernier cours.",
+   "starter": "Mon tuteur m'a expliqué que…",
+   "review_day": false
+  },
+  {
+   "day": 88,
+   "unit": 18,
+   "focus": "Discours rapporté",
+   "prompt": "Rapporte les questions d'une entrevue d'embauche.",
+   "starter": "On m'a demandé si… / ce que…",
+   "review_day": false
+  },
+  {
+   "day": 89,
+   "unit": 18,
+   "focus": "Discours rapporté",
+   "prompt": "Résume une nouvelle en rapportant ce qu'a dit une personnalité.",
+   "starter": "Le ministre a annoncé que…",
+   "review_day": false
+  },
+  {
+   "day": 90,
+   "unit": 18,
+   "focus": "Discours rapporté",
+   "prompt": "RÉVISION : réécris tes erreurs corrigées, puis transforme 3 phrases directes au discours indirect au passé (concordance des temps).",
+   "starter": null,
+   "review_day": true
+  },
+  {
+   "day": 91,
+   "unit": 19,
+   "focus": "Voix passive & lequel / auquel / duquel",
+   "prompt": "Décris comment un rapport est produit au travail.",
+   "starter": "Les données sont extraites…, puis…",
+   "review_day": false
+  },
+  {
+   "day": 92,
+   "unit": 19,
+   "focus": "Voix passive & lequel / auquel / duquel",
+   "prompt": "Décris un monument ou un bâtiment de Toronto.",
+   "starter": "Ce bâtiment a été construit en…",
+   "review_day": false
+  },
+  {
+   "day": 93,
+   "unit": 19,
+   "focus": "Voix passive & lequel / auquel / duquel",
+   "prompt": "Parle d'un outil avec lequel tu travailles.",
+   "starter": "C'est un outil avec lequel…, grâce auquel…",
+   "review_day": false
+  },
+  {
+   "day": 94,
+   "unit": 19,
+   "focus": "Voix passive & lequel / auquel / duquel",
+   "prompt": "Décris un projet auquel tu as participé.",
+   "starter": "Le projet auquel j'ai participé…",
+   "review_day": false
+  },
+  {
+   "day": 95,
+   "unit": 19,
+   "focus": "Voix passive & lequel / auquel / duquel",
+   "prompt": "RÉVISION : réécris tes erreurs corrigées, puis mets 3 phrases actives à la voix passive.",
+   "starter": null,
+   "review_day": true
+  },
+  {
+   "day": 96,
+   "unit": 20,
+   "focus": "Gérondif & infinitif passé",
+   "prompt": "Comment apprends-tu le mieux ?",
+   "starter": "J'apprends en…",
+   "review_day": false
+  },
+  {
+   "day": 97,
+   "unit": 20,
+   "focus": "Gérondif & infinitif passé",
+   "prompt": "Raconte ta journée avec après avoir / après être.",
+   "starter": "Après avoir pris mon café, …",
+   "review_day": false
+  },
+  {
+   "day": 98,
+   "unit": 20,
+   "focus": "Gérondif & infinitif passé",
+   "prompt": "Ce que tu fais en même temps qu'autre chose.",
+   "starter": "J'écoute la radio en conduisant…",
+   "review_day": false
+  },
+  {
+   "day": 99,
+   "unit": 20,
+   "focus": "Gérondif & infinitif passé",
+   "prompt": "Lettre à toi-même au jour 1 : ce que ces 100 jours t'ont appris.",
+   "starter": "Après avoir écrit pendant 100 jours, …",
+   "review_day": false
+  },
+  {
+   "day": 100,
+   "unit": 20,
+   "focus": "Gérondif & infinitif passé",
+   "prompt": "FIN : relis ton texte du jour 1 et réécris-le avec tout ce que tu as appris. Compare les deux versions.",
+   "starter": null,
+   "review_day": true
+  }
+ ]
+}

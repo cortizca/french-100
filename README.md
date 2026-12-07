@@ -13,14 +13,48 @@ Each day has one short writing prompt built around one grammar point. Write 6–
 | 0–2 | Read the prompt and the grammar focus. Plan to use the focus at least 3 times. |
 | 2–12 | Write 6–8 sentences **without a dictionary**. Mark the words you're unsure of with `(?)`. |
 | 12–15 | Look up the marked words. Check gender, agreement and tense yourself. |
-| After | Get it corrected (incorrect → correct → why). Log the error count and any mistake that keeps coming back. |
+| After | Commit. The review bot corrects the entry and logs everything (about 1–2 min). |
 
 ## The 100-Day Challenge
 
-1. Fork or clone this repo.
-2. Each day, copy `TEMPLATE.md` to `journal/day-XXX.md` and write your entry.
-3. Add the corrections, then tick the day off in the tables below (`⬜` → `✅`).
-4. Optional: post your progress with **#100JoursDeFrançais**.
+1. On GitHub: **Add file → Create new file** → name it `journal/day-001.md` (3 digits).
+2. Paste [`TEMPLATE.md`](TEMPLATE.md), set `day` and `date`, write under **Mon texte**, and commit to `main`.
+3. Wait a minute or two, then open the file again. The bot adds corrections, a corrected text, vocabulary and a takeaway, and ticks the day below (`⬜` → `✅`).
+4. Check [`PROGRESS.md`](PROGRESS.md) for your streak, error trend, weak areas and grammar confidence.
+5. Every Monday, an Issue appears with a quiz built from your own recent mistakes. Close it when done.
+6. Optional: post your progress with **#100JoursDeFrançais**.
+
+## How the review bot works
+
+```
+journal/day-007.md pushed
+   └─► .github/workflows/review.yml
+         ├─ scripts/find_pending.py    entries with no review yet
+         ├─ Claude (claude-code-action) reads prompts/review.md → writes reviews/day-007.json
+         ├─ scripts/build.py           validates JSON, renders it into the entry,
+         │                             rebuilds data/ + PROGRESS.md, ticks README
+         └─ commits back to main
+```
+
+| File | What it holds |
+|---|---|
+| `reviews/day-XXX.json` | Claude's structured review: the source of truth |
+| `data/errors.csv` | Every mistake: day, unit, tag, severity, incorrect, correct, why |
+| `data/vocab.csv` | Suggested vocabulary, deduplicated |
+| `data/topics.json` | Accuracy on each unit's target structure |
+| `data/curriculum.json` | The 100 prompts, units and focus points |
+| `PROGRESS.md` | Generated dashboard |
+
+To re-review an entry, delete its `reviews/day-XXX.json` and run the workflow from the **Actions** tab. To fix a review by hand, edit the JSON and run the workflow: everything is rebuilt from the JSON.
+
+## Setup (one time)
+
+1. Install the Claude GitHub App on this repo: <https://github.com/apps/claude>.
+2. On your Mac, in Terminal, run `claude setup-token` (needs Claude Code installed and a Pro/Max plan). Copy the token it prints.
+3. In the repo: **Settings → Secrets and variables → Actions → New repository secret**. Name: `CLAUDE_CODE_OAUTH_TOKEN`, value: the token.
+4. **Settings → Actions → General → Workflow permissions**: select **Read and write permissions**.
+5. Commit your first entry.
+
 
 Day 1: Présent + verbes pronominaux. Day 100: Rewrite your Day 1 entry with everything you've learned.
 

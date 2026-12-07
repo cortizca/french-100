@@ -1,25 +1,10 @@
-# Jour XXX — <Grammar focus>
+---
+day: 1
+date: 2026-12-07
+---
 
-**Date :** YYYY-MM-DD
-**Prompt :** <copy from README>
-**Objectif :** use the grammar focus at least 3 times
+## ✍️ Mon texte
 
-## ✍️ Mon texte (premier jet)
+Écris ici 6–8 phrases. Mets (?) après un mot dont tu n'es pas sûre.
 
-<!-- 6–8 sentences, no dictionary. Mark uncertain words with (?) -->
-
-## 🔍 Corrections
-
-| ❌ Incorrect | ✅ Correct | 💡 Why | Tag |
-|---|---|---|---|
-| | | | |
-
-## ✅ Texte corrigé
-
-<!-- Clean final version -->
-
-## 📌 À retenir
-
-- <one rule or expression to remember>
-
-**Erreurs :** 0 · **Temps :** 15 min
+<!-- REVIEW -->

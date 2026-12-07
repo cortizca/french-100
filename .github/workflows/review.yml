@@ -1,0 +1,60 @@
+name: Review journal entry
+
+on:
+  push:
+    branches: [main]
+    paths: ["journal/**.md"]
+  workflow_dispatch: # run by hand from the Actions tab to catch up on missed entries
+
+permissions:
+  contents: write   # commit the review back
+  id-token: write   # required by claude-code-action
+
+concurrency:
+  group: journal-review
+  cancel-in-progress: false
+
+jobs:
+  review:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Find entries without a review
+        id: pending
+        run: python scripts/find_pending.py >> "$GITHUB_OUTPUT"
+
+      - name: Review with Claude
+        if: steps.pending.outputs.files != ''
+        uses: anthropics/claude-code-action@v1
+        with:
+          claude_code_oauth_token: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
+          prompt: |
+            Read prompts/review.md and follow it exactly.
+            Entries to review: ${{ steps.pending.outputs.files }}
+            Write one reviews/day-XXX.json per entry and nothing else.
+          claude_args: |
+            --model sonnet
+            --max-turns 15
+            --permission-mode default
+            --allowedTools Read,Write,Glob
+
+      - name: Render reviews and rebuild stats
+        run: python scripts/build.py
+
+      - name: Commit
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          if git diff --cached --quiet; then
+            echo "Nothing to commit"
+          else
+            git commit -m "review: ${{ steps.pending.outputs.files || 'rebuild stats' }}"
+            git pull --rebase
+            git push
+          fi
